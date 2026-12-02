@@ -13,6 +13,6 @@ const facebook = ''; //  full link, e.g. 'https://www.facebook.com/yourpage'
 /// Put square photos in web/images, then write the path here,
 /// e.g. 'images/sugandhya.jpg'
 const founderPhotos = {
-  'sugandhya': '',
-  'shanika': '',
+  'sugandhya': 'images/sugandhya.webp',
+  'shanika': 'images/shanika.webp',
 };
