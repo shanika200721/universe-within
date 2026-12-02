@@ -1,0 +1,5 @@
+.tools/
+.dart_tool/
+
+# Private notes, not for the public repo
+Technical document.pdf

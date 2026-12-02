@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universe Within | Counselling and wellness in Sri Lanka</title>
+<meta name="description" content="Universe Within is a Sri Lankan counselling and wellness organisation. Book a counselling session, or join us as a counsellor.">
+<meta name="theme-color" content="#d9d8ff">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Unbounded:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+/* Animation is on for everyone, unless a visitor turns it off in the footer */
+(() => {
+  let saved; try { saved = localStorage.getItem('motion'); } catch (e) {}
+  const still = saved === 'off';
+  document.documentElement.classList.add('js', still ? 'still' : 'moving');
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar" id="bar">
+  <a class="brand" href="#top">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9" fill="currentColor"/><ellipse cx="20" cy="20" rx="18" ry="6.5" fill="none" stroke="currentColor" stroke-width="2" transform="rotate(-24 20 20)"/><circle cx="35" cy="11" r="3" fill="var(--sun)"/></svg>
+    <span data-name>Universe Within</span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#support">Support</a>
+    <a href="#steps">How it works</a>
+    <a href="#founders">Founders</a>
+    <a href="#join">For counsellors</a>
+    <a class="btn" href="#contact" data-tab="client">Book a session</a>
+  </nav>
+</header>
+
+<nav class="track" id="track" aria-label="Sections">
+  <a href="#top"><span>Start</span></a>
+  <a href="#breathe"><span>Breathe</span></a>
+  <a href="#support"><span>Support</span></a>
+  <a href="#steps"><span>How it works</span></a>
+  <a href="#founders"><span>Founders</span></a>
+  <a href="#join"><span>For counsellors</span></a>
+  <a href="#contact"><span>Contact</span></a>
+</nav>
+
+<main id="main">
+
+<!-- 1. HERO: scrolling travels into the mind -->
+<section class="hero" id="top" data-tone="light">
+  <div class="stage">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="hero-copy" id="heroCopy">
+      <h1>There is a universe within you</h1>
+      <p>Counselling with people who take the time to explore it with you.</p>
+      <div class="row">
+        <a class="btn" href="#contact" data-tab="client">Book a session</a>
+        <a class="link" href="#join">I'm a counsellor</a>
+      </div>
+      <button class="motion motion-on" type="button">Turn on animation</button>
+    </div>
+    <div class="inside" id="inside">
+      <div class="feelings" aria-hidden="true">
+        <i style="--x:14%;--y:24%">hope</i><i style="--x:74%;--y:20%">worry</i><i style="--x:78%;--y:72%">love</i>
+        <i style="--x:18%;--y:76%">grief</i><i style="--x:45%;--y:15%">anger</i><i style="--x:50%;--y:85%">wonder</i>
+      </div>
+      <h2>Some days it shines.<br>Some days it is a lot to carry.</h2>
+      <p>You don't have to find your way through it alone.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. BREATHE: hold the circle to settle the stars -->
+<section class="breathe" id="breathe" data-tone="dark">
+  <div class="breathe-copy">
+    <h2>Start with one breath</h2>
+    <p>Press and hold the circle as you breathe in. Let go as you breathe out. Watch what happens to the noise.</p>
+  </div>
+  <div class="breathe-stage">
+    <canvas id="dust" aria-hidden="true"></canvas>
+    <button id="orb" type="button"><span id="orbText">Hold to breathe in</span></button>
+  </div>
+  <p class="breathe-note" id="breathNote" aria-live="polite">&nbsp;</p>
+</section>
+
+<!-- 3. SUPPORT -->
+<section class="support" id="support" data-tone="light">
+  <div class="wrap">
+    <h2 class="rise">What would you like to talk about?</h2>
+    <p class="lead rise">Choose whatever feels closest. If nothing fits, that's fine too. You can come without a name for it.</p>
+    <div class="topics">
+      <div class="planet" id="planet" aria-hidden="true">
+        <svg viewBox="0 0 400 400"><g fill="none" stroke="#17153f" stroke-width="2"><ellipse cx="200" cy="200" rx="185" ry="60" transform="rotate(-20 200 200)"/><ellipse cx="200" cy="200" rx="180" ry="70" transform="rotate(25 200 200)"/><ellipse cx="200" cy="200" rx="175" ry="62" transform="rotate(70 200 200)"/><ellipse cx="200" cy="200" rx="182" ry="66" transform="rotate(115 200 200)"/></g><circle cx="200" cy="200" r="72" fill="#5a54d6"/><circle cx="178" cy="176" r="20" fill="#7b76ea"/><circle cx="26" cy="263" r="12" fill="#ffb25c"/></svg>
+        <svg viewBox="0 0 400 400"><ellipse cx="200" cy="200" rx="180" ry="110" fill="none" stroke="#17153f" stroke-width="2" transform="rotate(-18 200 200)"/><circle cx="148" cy="214" r="84" fill="#5a54d6"/><circle cx="254" cy="186" r="84" fill="#ffb25c"/></svg>
+        <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="168" fill="none" stroke="#17153f" stroke-width="2"/><circle cx="200" cy="200" r="112" fill="none" stroke="#17153f" stroke-width="2"/><circle cx="200" cy="200" r="54" fill="#ffb25c"/><circle cx="88" cy="200" r="30" fill="#5a54d6"/><circle cx="296" cy="142" r="22" fill="#17153f"/><circle cx="290" cy="342" r="16" fill="#5a54d6"/><circle cx="146" cy="41" r="11" fill="#17153f"/></svg>
+        <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="150" fill="#ffb25c"/><circle cx="218" cy="190" r="142" fill="#17153f"/><circle cx="262" cy="130" r="4" fill="#fff"/><circle cx="180" cy="230" r="3" fill="#fff"/><circle cx="286" cy="226" r="3" fill="#fff"/></svg>
+        <svg viewBox="0 0 400 400"><circle cx="240" cy="240" r="130" fill="#5a54d6"/><g fill="none" stroke="#17153f" stroke-width="2"><path d="M20 60L170 160M70 20L210 130M14 130L130 200"/></g><circle cx="170" cy="160" r="16" fill="#ffb25c"/><circle cx="210" cy="130" r="11" fill="#17153f"/><circle cx="130" cy="200" r="11" fill="#17153f"/></svg>
+        <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="178" fill="#fff"/><circle cx="200" cy="200" r="136" fill="#ffd9a8"/><circle cx="200" cy="200" r="92" fill="#ffb25c"/><circle cx="200" cy="200" r="38" fill="#17153f"/></svg>
+      </div>
+      <div class="list" id="topicList">
+        <details name="topic" open><summary>Stress and anxiety</summary><p>When your thoughts keep circling and your body won't rest. We slow things down and find what helps you feel steady.</p></details>
+        <details name="topic"><summary>Relationships</summary><p>Conflict, distance, trust or a break-up. Make sense of what is happening between you, and what you need.</p></details>
+        <details name="topic"><summary>Family life</summary><p>Parenting, expectations and differences between generations. Space to be heard without taking sides.</p></details>
+        <details name="topic"><summary>Grief and loss</summary><p>Losing someone, or a life you had pictured. There is no timetable here, and no right way to do it.</p></details>
+        <details name="topic"><summary>Study and work pressure</summary><p>Exams, burnout, big decisions and the feeling of falling behind. Put it down for a while and look at it together.</p></details>
+        <details name="topic"><summary>Self-worth</summary><p>For when you are kinder to everyone else than to yourself. Get to know the person underneath the criticism.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. STEPS -->
+<section class="steps" id="steps" data-tone="light">
+  <div class="wrap">
+    <h2 class="rise">How it works</h2>
+    <div class="path" id="path">
+      <svg id="pathSvg" aria-hidden="true"><path class="ghost"/><path class="drawn" id="drawn" pathLength="1"/></svg>
+      <ol>
+        <li><b>1</b><h3>Reach out</h3><p>Send a short message. Your name and a way to reach you is enough.</p></li>
+        <li><b>2</b><h3>Find your counsellor</h3><p>We reply, answer your questions and suggest who could suit you.</p></li>
+        <li><b>3</b><h3>Have your first session</h3><p>Talk at your own pace. You decide what to share and when.</p></li>
+        <li><b>4</b><h3>Keep going, your way</h3><p>Agree on next steps together, and change them whenever you need to.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 5. FOUNDERS -->
+<section class="founders" id="founders" data-tone="light">
+  <div class="wrap">
+    <h2 class="rise">Founded by two counsellors</h2>
+    <div class="pair">
+      <article class="person rise">
+        <div class="portrait a" data-photo="sugandhya" data-alt="Portrait of Ms. Sugandhya Thathsarani"><span aria-hidden="true">ST</span></div>
+        <h3>Ms. Sugandhya Thathsarani</h3>
+        <p class="role">Co-founder, Professional Counsellor</p>
+        <ul>
+          <li>BSc (Hons) in BST, University of Sri Jayewardenepura, Sri Lanka</li>
+          <li>Diploma in Psychology and Counselling</li>
+          <li>Member of SLNIPC</li>
+        </ul>
+      </article>
+      <article class="person rise">
+        <div class="portrait b" data-photo="shanika" data-alt="Portrait of Ms. Shanika Munasinghe"><span aria-hidden="true">SM</span></div>
+        <h3>Ms. Shanika Munasinghe</h3>
+        <p class="role">Co-founder, Professional Counsellor</p>
+        <ul>
+          <li>BSc (Hons) in CS, University of Kelaniya</li>
+          <li>Diploma in Psychology and Counselling</li>
+          <li>Member of SLNIPC</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 6. JOIN -->
+<section class="join" id="join" data-tone="light">
+  <svg class="orbits" viewBox="0 0 600 600" aria-hidden="true"><g fill="none" stroke="#17153f" stroke-width="2"><circle cx="300" cy="300" r="120"/><circle cx="300" cy="300" r="200"/><circle cx="300" cy="300" r="280"/></g><circle cx="300" cy="300" r="56" fill="#17153f"/><g class="spin s1"><circle cx="420" cy="300" r="18" fill="#5a54d6"/></g><g class="spin s2"><circle cx="300" cy="100" r="26" fill="#fff"/></g><g class="spin s3"><circle cx="20" cy="300" r="20" fill="#5a54d6"/></g></svg>
+  <div class="wrap">
+    <h2 class="rise">Are you a counsellor? Join our orbit.</h2>
+    <p class="lead rise">We welcome outside counsellors who want to see clients through Universe Within. Tell us about your training, your memberships and the people you work best with.</p>
+    <a class="btn rise" href="#contact" data-tab="counsellor">Apply to join</a>
+  </div>
+</section>
+
+<!-- 7. CONTACT -->
+<section class="contact" id="contact" data-tone="dark">
+  <div class="wrap cols">
+    <div>
+      <h2 class="rise">Say hello</h2>
+      <p class="lead">A few words are enough. There's no need to explain everything here.</p>
+      <ul class="channels" id="channels"></ul>
+      <aside class="urgent">
+        <h3>Need help right now?</h3>
+        <p>We are not an emergency service. If you or someone else may be in danger, please call:</p>
+        <ul>
+          <li><a href="tel:1926">1926</a> National Mental Health Helpline</li>
+          <li><a href="tel:1333">1333</a> CCCline counselling support</li>
+          <li><a href="tel:1990">1990</a> Suwa Seriya ambulance</li>
+        </ul>
+      </aside>
+    </div>
+    <div class="panel">
+      <div class="tabs" role="tablist" aria-label="Who is writing?">
+        <button role="tab" id="t-client" aria-controls="f-client" aria-selected="true">I'd like a session</button>
+        <button role="tab" id="t-counsellor" aria-controls="f-counsellor" aria-selected="false" tabindex="-1">I'm a counsellor</button>
+      </div>
+      <div id="f-client" role="tabpanel" aria-labelledby="t-client">
+        <form data-subject="Counselling session request">
+          <label>Your name<input name="Name" autocomplete="name" required></label>
+          <label>Phone or email<input name="Phone or email" required></label>
+          <label>Topic <small>(optional)</small>
+            <select name="Topic"><option value="">I'd rather say later</option><option>Stress and anxiety</option><option>Relationships</option><option>Family life</option><option>Grief and loss</option><option>Study and work pressure</option><option>Self-worth</option><option>Something else</option></select></label>
+          <label>Best time to reach you <small>(optional)</small><input name="Best time"></label>
+          <div class="send"></div>
+          <p class="status" role="status"></p>
+        </form>
+      </div>
+      <div id="f-counsellor" role="tabpanel" aria-labelledby="t-counsellor" hidden>
+        <form data-subject="Counsellor application">
+          <label>Your name<input name="Name" autocomplete="name" required></label>
+          <label>Phone or email<input name="Phone or email" required></label>
+          <label>Qualifications<textarea name="Qualifications" rows="3" required></textarea></label>
+          <label>Professional memberships <small>(optional)</small><input name="Memberships"></label>
+          <label>Who you work best with <small>(optional)</small><input name="Works best with"></label>
+          <div class="send"></div>
+          <p class="status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+  <footer class="wrap">
+    <span>&copy; <span id="year">2026</span> <span data-name>Universe Within</span></span>
+    <button class="motion" type="button">Turn off animation</button>
+    <a href="#top">Back to the start</a>
+  </footer>
+</section>
+</main>
+
+<script defer src="main.dart.js"></script>
+</body>
+</html>
